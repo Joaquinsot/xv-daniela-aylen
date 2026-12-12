@@ -2205,6 +2205,47 @@ body:not(.is-locked) .music-fab {
   font-size: 0.96rem;
 }
 
+.footer-credit-wrap {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(194, 149, 78, 0.24);
+  display: flex;
+  justify-content: center;
+}
+
+.footer-credit-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  color: var(--sage-deep);
+  background: rgba(255, 252, 253, 0.65);
+  border: 1px solid rgba(92, 131, 103, 0.28);
+  box-shadow: 0 6px 16px rgba(92, 131, 103, 0.08);
+  transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.footer-credit-link svg {
+  color: #3a7d52;
+  flex-shrink: 0;
+}
+
+.footer-credit-link strong {
+  color: var(--gold-dark);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.footer-credit-link:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 253, 254, 0.94);
+  border-color: var(--border-gold-strong);
+  box-shadow: 0 10px 22px rgba(92, 131, 103, 0.16);
+}
+
 /* ==========================================================================
    TOAST NOTIFICATION
    ========================================================================== */
