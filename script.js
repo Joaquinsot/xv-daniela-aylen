@@ -669,7 +669,7 @@
       'DTSTART:20261219T213000Z',
       'DTEND:20261220T053000Z',
       'SUMMARY:XV Años de Daniela Aylen Lara Quistiano',
-      'DESCRIPTION:Hay momentos inolvidables que se atesoran en el corazón para siempre, por esa razón, quiero que celebres conmigo éste día tan especial.\\n\\nPapás: Sergio Lara Muñoz y Marlene Quistiano Lara\\nPadrinos: Geovany Lara Flores y Mariela Badillo Saucedo\\n\\nHorarios:\\n- Misa: 3:30 pm en Parroquia de Papalotla (https://maps.app.goo.gl/154zJtA4wKnbMP8MA)\\n- Recepción: 4:00 pm en Salón Oasis (https://maps.app.goo.gl/PTvKgszfCb8MqS4W7)\\n- Vals: 8:00 pm\\n- Fiesta: 9:00 pm\\n- Banda: 11:00 pm',
+      'DESCRIPTION:Hay momentos inolvidables que se atesoran en el corazón para siempre, por esa razón, quiero que celebres conmigo éste día tan especial.\\n\\nPapás: Sergio Lara Muñoz y Marlene Quistiano Lara\\nPadrinos: Geovany Lara Flores y Mariela Badillo Saucedo\\n\\nHorarios:\\n- Misa: 3:30 pm en Parroquia de Papalotla (https://maps.app.goo.gl/154zJtA4wKnbMP8MA)\\n- Recepción: 4:00 pm en Salón Oasis (https://maps.app.goo.gl/PTvKgszfCb8MqS4W7)\\n- Vals: 7:30 pm\\n- Fiesta: 9:00 pm\\n- Banda: 11:00 pm',
       'LOCATION:Parroquia de Papalotla / Salón Oasis',
       'END:VEVENT',
       'END:VCALENDAR',
